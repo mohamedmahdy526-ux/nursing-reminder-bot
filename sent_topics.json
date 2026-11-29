@@ -1,5 +1,4 @@
 [
-  "Oncology - Chemotherapy Side Effects",
   "Pharmacology - Heparin & INR Monitoring",
   "Maternal - Labor Stages",
   "Infection Control - PPE Donning & Doffing",
@@ -98,5 +97,6 @@
   "Blood - Type & Crossmatch",
   "Oncology - Neutropenic Precautions",
   "Fluid & Electrolytes - Hyponatremia",
-  "IV Therapy - IV Flow Rate Calculation"
+  "IV Therapy - IV Flow Rate Calculation",
+  "Maternal - Postpartum Hemorrhage"
 ]
