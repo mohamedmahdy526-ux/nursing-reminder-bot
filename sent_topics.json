@@ -1,5 +1,4 @@
 [
-  "Infection Control - PPE Donning & Doffing",
   "Infection Control - CAUTI Prevention",
   "Emergency - Stroke Recognition (FAST)",
   "Surgical - Pre-Op Checklist",
@@ -98,5 +97,6 @@
   "IV Therapy - IV Flow Rate Calculation",
   "Maternal - Postpartum Hemorrhage",
   "Oncology - Chemotherapy Side Effects",
-  "Fluid & Electrolytes - Hyponatremia"
+  "Fluid & Electrolytes - Hyponatremia",
+  "Maternal - Labor Stages"
 ]
