@@ -1,5 +1,4 @@
 [
-  "Emergency - Stroke Recognition (FAST)",
   "Surgical - Pre-Op Checklist",
   "Neonatal Nursing (NICU) - Respiratory Distress Syndrome",
   "Renal - Acute Kidney Injury",
@@ -98,5 +97,6 @@
   "Oncology - Chemotherapy Side Effects",
   "Fluid & Electrolytes - Hyponatremia",
   "Maternal - Labor Stages",
-  "Maternal - Postpartum Hemorrhage"
+  "Maternal - Postpartum Hemorrhage",
+  "Infection Control - CAUTI Prevention"
 ]
