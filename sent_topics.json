@@ -1,5 +1,4 @@
 [
-  "ECG - Atrial Fibrillation",
   "Intensive Care - Vasopressors & Inotropes",
   "Pediatric - Febrile Seizure",
   "ECG - ST Elevation & MI Recognition",
@@ -98,5 +97,6 @@
   "Intensive Care - Hemodynamic Monitoring",
   "Pediatric - Growth & Development Milestones",
   "Pediatric - Vital Signs by Age",
-  "Neonatal Nursing (NICU) - Thermoregulation"
+  "Neonatal Nursing (NICU) - Thermoregulation",
+  "Intensive Care - Shock Types & Management"
 ]
