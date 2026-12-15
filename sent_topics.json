@@ -1,5 +1,4 @@
 [
-  "Pediatric - Febrile Seizure",
   "ECG - ST Elevation & MI Recognition",
   "Emergency - Anaphylaxis Management",
   "Ventilator - Weaning Criteria",
@@ -98,5 +97,6 @@
   "Pediatric - Vital Signs by Age",
   "Neonatal Nursing (NICU) - Thermoregulation",
   "Intensive Care - Shock Types & Management",
-  "ECG - Atrial Fibrillation"
+  "ECG - Atrial Fibrillation",
+  "Intensive Care - Vasopressors & Inotropes"
 ]
