@@ -1,5 +1,4 @@
 [
-  "Wound - Surgical Site Infection",
   "Neonatal Nursing (NICU) - Phototherapy for Jaundice",
   "Diabetes - Hypoglycemia Treatment",
   "Fluid & Electrolytes - IV Fluids Types",
@@ -98,5 +97,6 @@
   "Intensive Care - Vasopressors & Inotropes",
   "Infection Control - Hand Hygiene (5 Moments)",
   "ECG - ST Elevation & MI Recognition",
-  "Fluid & Electrolytes - Hyperkalemia"
+  "Fluid & Electrolytes - Hyperkalemia",
+  "Ventilator - Weaning Criteria"
 ]
