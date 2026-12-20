@@ -1,5 +1,4 @@
 [
-  "IV Therapy - Peripheral IV Insertion",
   "Cardiac - CPR & ACLS Algorithms",
   "Intensive Care - Acid-Base Balance",
   "Cardiac - 12-Lead ECG Basics",
@@ -98,5 +97,6 @@
   "Infection Control - PPE Donning & Doffing",
   "Pharmacology - Digoxin Toxicity",
   "Surgical - Post-Op Complications",
-  "Ventilator - Modes (AC, SIMV, PSV)"
+  "Ventilator - Modes (AC, SIMV, PSV)",
+  "Emergency - Trauma Assessment (ABCDE)"
 ]
