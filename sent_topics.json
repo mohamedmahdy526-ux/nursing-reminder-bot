@@ -1,5 +1,4 @@
 [
-  "Emergency - Anaphylaxis Management",
   "Emergency - Triage Systems (ESI)",
   "Intensive Care - Sepsis Bundle (Hour-1)",
   "Pediatric - Dehydration Assessment",
@@ -98,5 +97,6 @@
   "Diabetes - Hypoglycemia Treatment",
   "Infection Control - VAP Prevention",
   "Wound - Pressure Injury Stages",
-  "Communication - ISBAR Handover"
+  "Communication - ISBAR Handover",
+  "Ethics - Patient Confidentiality"
 ]
